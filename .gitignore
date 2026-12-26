@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+bin/
+*.iso
+*.qcow2
+settings.json
